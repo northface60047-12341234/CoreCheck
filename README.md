@@ -1,3 +1,5 @@
+<img width="834" height="375" alt="Screenshot 2026-12-22 161647" src="https://github.com/user-attachments/assets/097d21e6-13ec-4711-b155-b4e939247678" />
+<img width="950" height="470" alt="Screenshot 2026-12-22 161624" src="https://github.com/user-attachments/assets/2073810e-b679-4c7f-9e43-a3cd3a6d3256" />
 # CoreCheck
 
 A browser-based PC testing site.
